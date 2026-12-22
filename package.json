@@ -1,0 +1,13 @@
+{
+  "name": "tryapps-open-apps-lab",
+  "version": "1.0.0",
+  "description": "Official holding company website and application portal for Open Apps Lab (tryapps.com).",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
